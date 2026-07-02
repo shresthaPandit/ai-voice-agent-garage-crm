@@ -1,0 +1,24 @@
+# Internal / build artifacts
+.claude/
+CLAUDE.md
+create_docx.py
+nul
+
+# Bulky exported documents (source of truth lives in README + docs/)
+*.docx
+*.pdf
+
+# Original unredacted screenshots (redacted copies live in docs/images/)
+ghl_customfields_createdbyme.png
+gh_tags_createdbyme.png
+Voice_AI_Assistant_Complete_Documentation.md
+
+# Unredacted source doc (redacted copy lives in docs/GHL_WORKFLOWS.md)
+/GHL_WORKFLOWS.md
+
+# OS / editor cruft
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
